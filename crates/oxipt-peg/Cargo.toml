@@ -1,0 +1,7 @@
+[package]
+name = "oxipt-peg"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+oxipt-peg-macro = { path = "../oxipt-peg-macro" }

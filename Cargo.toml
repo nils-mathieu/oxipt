@@ -3,4 +3,9 @@ name = "oxipt"
 version = "0.1.0"
 edition = "2024"
 
+[workspace]
+members = ["crates/*"]
+resolver = "2"
+
 [dependencies]
+oxipt-syntax = { path = "crates/oxipt-syntax" }
